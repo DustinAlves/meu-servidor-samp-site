@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Servidor SA-MP Mobile - Roleplay Brasileiro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2><i class="fas fa-gamepad"></i> SA-MP Mobile BR</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#features" class="nav-link">Recursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#connect" class="nav-link">Conectar</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#download" class="nav-link">Download</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>Bem-vindo ao Melhor Servidor SA-MP Mobile do Brasil!</h1>
+                    <p>Experimente o roleplay mais autêntico com sistemas brasileiros completos, economia realista e diversão garantida!</p>
+                    <div class="hero-buttons">
+                        <a href="#connect" class="btn btn-primary">Conectar Agora</a>
+                        <a href="#features" class="btn btn-secondary">Conhecer Recursos</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://via.placeholder.com/500x300/4CAF50/FFFFFF?text=SA-MP+Mobile" alt="SA-MP Mobile">
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Recursos Exclusivos</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Mobile & PC</h3>
+                        <p>Compatível com dispositivos móveis Android/iOS e computadores PC. Jogue onde quiser!</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Sistema de Empregos</h3>
+                        <p>7 profissões brasileiras: Motorista, Taxista, Policial, Médico, Mecânico e muito mais!</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h3>Economia Brasileira</h3>
+                        <p>Sistema econômico baseado no Brasil com salário mínimo, banco e pagamentos automáticos.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <h3>Sistema de Inventário</h3>
+                        <p>Inventário completo com 20 slots, sistema de itens e interface intuitiva em português.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Roleplay Autêntico</h3>
+                        <p>Experiência de roleplay genuinamente brasileira com mods dos melhores servidores nacionais.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>24/7 Online</h3>
+                        <p>Servidor online 24 horas por dia, 7 dias por semana. Diversão garantida a qualquer hora!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="connect" class="connect">
+            <div class="container">
+                <h2>Como Conectar</h2>
+                <div class="connect-info">
+                    <div class="server-info">
+                        <h3><i class="fas fa-server"></i> Informações do Servidor</h3>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>Nome:</strong> Meu Servidor SA-MP Mobile
+                            </div>
+                            <div class="info-item">
+                                <strong>IP:</strong> <span id="server-ip">7777-ixke8zb4bmxrbm9nde9ha-1f423397.manusvm.computer</span>
+                                <button class="copy-btn" onclick="copyIP()"><i class="fas fa-copy"></i></button>
+                            </div>
+                            <div class="info-item">
+                                <strong>Porta:</strong> 7777
+                            </div>
+                            <div class="info-item">
+                                <strong>Modo:</strong> Roleplay Brasileiro
+                            </div>
+                            <div class="info-item">
+                                <strong>Jogadores:</strong> <span id="player-count">0/50</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Status:</strong> <span id="server-status" class="status-online">Online</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="connect-steps">
+                        <h3><i class="fas fa-list-ol"></i> Passos para Conectar</h3>
+                        <ol>
+                            <li>Baixe o SA-MP mobile ou abra o SA-MP no PC</li>
+                            <li>Vá em "Adicionar Servidor" ou "Add Server"</li>
+                            <li>Digite o IP: <strong>7777-ixke8zb4bmxrbm9nde9ha-1f423397.manusvm.computer</strong></li>
+                            <li>Digite a porta: <strong>7777</strong></li>
+                            <li>Clique em "Conectar" e divirta-se!</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="download" class="download">
+            <div class="container">
+                <h2>Downloads</h2>
+                <div class="download-grid">
+                    <div class="download-card">
+                        <div class="download-icon">
+                            <i class="fab fa-android"></i>
+                        </div>
+                        <h3>SA-MP Mobile Android</h3>
+                        <p>Baixe o SA-MP para dispositivos Android e jogue em qualquer lugar!</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.rockstargames.gtasa" class="btn btn-primary" target="_blank">
+                            <i class="fab fa-google-play"></i> Google Play
+                        </a>
+                    </div>
+                    <div class="download-card">
+                        <div class="download-icon">
+                            <i class="fab fa-apple"></i>
+                        </div>
+                        <h3>SA-MP Mobile iOS</h3>
+                        <p>Disponível para iPhone e iPad na App Store oficial.</p>
+                        <a href="https://apps.apple.com/app/grand-theft-auto-san-andreas/id763692274" class="btn btn-primary" target="_blank">
+                            <i class="fab fa-app-store"></i> App Store
+                        </a>
+                    </div>
+                    <div class="download-card">
+                        <div class="download-icon">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h3>SA-MP PC</h3>
+                        <p>Versão clássica para computadores Windows com SA-MP 0.3.7.</p>
+                        <a href="https://www.sa-mp.mp/download/" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-download"></i> Download PC
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="commands">
+            <div class="container">
+                <h2>Comandos Principais</h2>
+                <div class="commands-grid">
+                    <div class="command-category">
+                        <h3><i class="fas fa-briefcase"></i> Economia</h3>
+                        <ul>
+                            <li><code>/empregos</code> - Ver empregos disponíveis</li>
+                            <li><code>/trabalhar</code> - Trabalhar e ganhar dinheiro</li>
+                            <li><code>/banco</code> - Acessar sistema bancário</li>
+                            <li><code>/status</code> - Ver status econômico</li>
+                        </ul>
+                    </div>
+                    <div class="command-category">
+                        <h3><i class="fas fa-box"></i> Inventário</h3>
+                        <ul>
+                            <li><code>/inventario</code> - Abrir inventário</li>
+                            <li><code>/daritem [id] [item] [qtd]</code> - Dar item (admin)</li>
+                        </ul>
+                    </div>
+                    <div class="command-category">
+                        <h3><i class="fas fa-info-circle"></i> Geral</h3>
+                        <ul>
+                            <li><code>/ajuda</code> - Lista de comandos</li>
+                            <li><code>/regras</code> - Regras do servidor</li>
+                            <li><code>/admins</code> - Admins online</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-gamepad"></i> SA-MP Mobile BR</h3>
+                    <p>O melhor servidor de roleplay brasileiro para SA-MP mobile e PC.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Úteis</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#features">Recursos</a></li>
+                        <li><a href="#connect">Conectar</a></li>
+                        <li><a href="#download">Download</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-envelope"></i> contato@sampbr.com</p>
+                    <p><i class="fab fa-discord"></i> Discord: SA-MP BR</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SA-MP Mobile BR. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
